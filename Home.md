@@ -1,2 +1,2 @@
 ****Welcome to the Lexical-syntax-semantic-analysis-of-Hindi-text- wiki!****
-I have created different codes that will be required in order to process a natural language through different phases of language processing.
+I have created different codes that will be required in order to process a natural language through different phases of language processing. I have used Hindi as an input natural language.

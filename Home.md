@@ -1,2 +1,2 @@
 ****Welcome to the Lexical-syntax-semantic-analysis-of-Hindi-text- wiki!****
-I have created code to convert CFG to CNF by using simple recurrsive approach. This code will be used at time of syntax processing.
+I have created different codes that will be required in order to process a natural language through different phases of language processing.
